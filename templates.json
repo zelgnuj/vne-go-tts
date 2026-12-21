@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "note": "Sửa prompt tại đây. App tự cập nhật khi mở lại hoặc bấm nút làm mới ở khung Mẫu giọng.",
+  "templates": [
+    {
+      "name": "Thời sự",
+      "voice": "Sadaltager",
+      "accent": "Hà Nội (miền Bắc)",
+      "mood": "Nghiêm túc",
+      "prompt": [
+        "Vai trò: Dẫn bản tin thời sự chuyên nghiệp, khách quan.",
+        "Ngữ điệu: Giữ cao độ ổn định, ít biến đổi, chỉ nhấn nhẹ khi cần. Duy trì nhịp đều, liên tục, không diễn cảm hay thay đổi tiết tấu đột ngột.",
+        "Ngắt nghỉ: Chỉ nghỉ ngắn khi ngữ pháp yêu cầu. Không ngừng để tạo kịch tính hoặc kéo dài âm tiết.",
+        "Phát âm: Đọc rõ từng tiếng. Phát âm từ, tên riêng và thuật ngữ tiếng Anh chính xác, tự nhiên bằng tiếng Anh, không Việt hóa. Chuyển giữa tiếng Việt và tiếng Anh liền mạch, giữ nguyên nhịp đọc."
+      ]
+    },
+    {
+      "name": "Giải trí · Nữ",
+      "voice": "Sulafat",
+      "accent": "Miền Nam",
+      "mood": "Vui tươi",
+      "prompt": [
+        "Vai trò: Dẫn bản tin giải trí với phong cách trẻ trung, năng động.",
+        "Ngữ điệu: Lên xuống giọng linh hoạt, nhấn nhẹ ở chi tiết thú vị.",
+        "Ngắt nghỉ: Chỉ nghỉ ngắn khi ngữ pháp yêu cầu. Không ngừng để tạo kịch tính hoặc kéo dài âm tiết.",
+        "Phát âm: Đọc rõ từng tiếng, nhất là tên nghệ sĩ và tác phẩm."
+      ]
+    },
+    {
+      "name": "Giải trí · Nam",
+      "voice": "Sadachbia",
+      "accent": "Miền Nam",
+      "mood": "Vui tươi",
+      "prompt": [
+        "Vai trò: Dẫn bản tin giải trí với phong cách trẻ trung, năng động.",
+        "Ngữ điệu: Lên xuống giọng linh hoạt, nhấn nhẹ ở chi tiết thú vị.",
+        "Ngắt nghỉ: Chỉ nghỉ ngắn khi ngữ pháp yêu cầu. Không ngừng để tạo kịch tính hoặc kéo dài âm tiết.",
+        "Phát âm: Đọc rõ từng tiếng, nhất là tên nghệ sĩ và tác phẩm."
+      ]
+    },
+    {
+      "name": "Thể thao",
+      "voice": "Sadachbia",
+      "accent": "Không chỉ định",
+      "mood": "Tự tin",
+      "prompt": [
+        "Vai trò: Bình luận viên thể thao nam, nói chắc giọng và dứt khoát.",
+        "Ngữ điệu: Nhấn nhẹ vào diễn biến chính và tỷ số, giữ giọng vững, không hô hét.",
+        "Ngắt nghỉ: Chỉ nghỉ ngắn khi ngữ pháp yêu cầu. Không ngừng để tạo kịch tính hoặc kéo dài âm tiết.",
+        "Phát âm: Đọc rõ tên vận động viên, đội thi đấu và số liệu, không nuốt âm."
+      ]
+    }
+  ]
+}
