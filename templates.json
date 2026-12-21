@@ -49,15 +49,6 @@
         "Ngắt nghỉ: Chỉ nghỉ ngắn khi ngữ pháp yêu cầu. Không ngừng để tạo kịch tính hoặc kéo dài âm tiết.",
         "Phát âm: Đọc rõ tên vận động viên, đội thi đấu và số liệu, không nuốt âm."
       ]
-    },
-    {
-      "name": "Thử đồng bộ",
-      "voice": "Kore",
-      "accent": "Không chỉ định",
-      "mood": "Điềm tĩnh",
-      "prompt": [
-        "Vai trò: Mẫu thử nghiệm đồng bộ."
-      ]
     }
   ]
 }
