@@ -50,14 +50,15 @@ Tải ở đây: **[Trang tải về](https://github.com/zelgnuj/vne-go-tts/rele
 
 1. Bấm **Kết nối API** (góc trên bên phải).
 2. **Dán key** vào ô (Ctrl+V hoặc Cmd+V).
-3. Tick ô **"Free Tier"**.
-4. Bấm **Xác nhận**.
+3. Tick ô **"Khóa thuộc dự án Free Tier"**.
+4. Giữ tick **"Nhớ khóa trên máy này"** để lần sau khỏi nhập lại.
+5. Bấm **Xác nhận**.
 
 Chấm chuyển sang **xanh** là xong.
 
 ![Nhập API key](img/nhap-api-key.jpg)
 
-> Mac hỏi mật khẩu? Nhập mật khẩu máy, chọn **Luôn cho phép**.
+> Key được lưu mã hóa trên máy bạn. Mac **không hỏi mật khẩu**.
 
 ---
 
@@ -80,7 +81,8 @@ Chấm chuyển sang **xanh** là xong.
 
 # Mẹo
 
-- **Nghe thử:** nghe nhanh câu đầu trước khi đọc cả bài.
+- **Token:** dưới thanh phát có số token mỗi bản đã dùng. Prompt càng ngắn càng tiết kiệm.
+- **Cập nhật:** app tự cập nhật khi mở. Số phiên bản ở góc trên phải; có bản mới thì hiện chấm xanh.
 - **Tốc độ:** nút **−** và **+**. 1,0× là bình thường.
 - **Prompt:** lời dặn cách đọc. Lỡ sửa hỏng thì bấm **Đặt lại**.
 - **Hạn mức:** gói miễn phí có giới hạn mỗi phút và mỗi ngày. Đừng bấm tạo liên tục.
