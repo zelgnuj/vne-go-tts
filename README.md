@@ -13,6 +13,10 @@
 
 **[Xem hướng dẫn từng bước](HUONG-DAN.md)**: cài đặt, lấy API key, tạo giọng.
 
+## 🎙️ Sửa mẫu giọng
+
+**[Cách sửa mẫu giọng cho cả nhóm](SUA-MAU-GIONG.md)**
+
 ## ✨ Tính năng
 
 - Nhiều mẫu giọng: Thời sự, Giải trí (nữ, nam), Thể thao
