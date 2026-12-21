@@ -66,16 +66,16 @@ Chấm chuyển sang **xanh** là xong.
 
 ![Màn hình chính](img/man-hinh-chinh.jpg)
 
-1. **Dán chữ** vào khung bên trái.
+1. **Dán chữ** vào khung bên trái (bấm nút **Dán** cho nhanh).
 2. **Chọn giọng** bên phải (Thời sự, Giải trí, Thể thao).
 3. Bấm **Tạo giọng nói**. Chờ vài giây.
-4. App tự phát. Nghe ổn thì bấm **Lưu WAV…**
+4. App tự phát. Ưng thì bấm **Lưu WAV…**
 
 ![Kết quả](img/ket-qua.jpg)
 
 > ⚠️ **Nhớ bấm Lưu WAV trước khi tắt app.** Chưa lưu là mất.
 
-**Chưa ưng?** Bấm **Tạo lại**. Bản cũ nằm trong ô danh sách ở góc trái thanh phát, bấm để nghe lại.
+**Chưa ưng?** Bấm **Tạo lại**. Bản cũ nằm trong ô danh sách bên trái thanh phát (giữ tối đa 3 bản), bấm để nghe lại.
 
 ---
 
