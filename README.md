@@ -21,7 +21,8 @@
 
 - Nhiều mẫu giọng: Thời sự, Giải trí (nữ, nam), Thể thao
 - Chỉnh tốc độ, vùng miền, cảm xúc và lời dặn cách đọc
-- Nghe thử và so sánh tối đa 3 bản
+- So sánh tối đa 3 bản đã tạo
+- Hiện số token đã dùng
 - Xuất file WAV
 - Tự cập nhật ngay trong app
 
