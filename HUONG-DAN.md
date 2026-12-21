@@ -98,7 +98,7 @@ Chấm chuyển sang **xanh** là xong.
 | Mất mạng giữa chừng | Có mạng lại, bấm **Tiếp tục**. |
 | Không có tiếng | Kiểm tra loa và âm lượng máy. |
 | Cửa sổ app trắng (Windows) | Cài **WebView2 Runtime** của Microsoft rồi mở lại. |
-| Đổi key khác | **Kết nối API** → dán key mới → **Xác nhận**. |
+| Đổi key khác | **Kết nối API** → chọn **Key 1 / 2 / 3** (lưu được 3 key). Ô trống thì dán key mới → **Xác nhận**. |
 
 Vẫn lỗi? Chụp màn hình (**che key đi**) gửi người quản lý.
 
