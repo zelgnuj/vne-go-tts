@@ -49,6 +49,18 @@
         "Ngắt nghỉ: Chỉ khi ngữ pháp cần; không kéo dài âm.",
         "Phát âm: Rõ tên vận động viên, đội, số liệu; không nuốt âm."
       ]
+    },
+    {
+      "name": "Giải thích · Chính trị",
+      "voice": "Charon",
+      "accent": "Miền Bắc",
+      "mood": "Theo hướng dẫn",
+      "prompt": [
+        "Vai trò: Người dẫn giải thích chính trị, điềm tĩnh, trung lập.",
+        "Ngữ điệu: Như giảng giải cho người nghe phổ thông; nhấn nhẹ ý chính và số liệu, không cảm xúc, không thiên vị, không hùng biện.",
+        "Ngắt nghỉ: Chỉ khi ngữ pháp cần; không kéo dài âm.",
+        "Phát âm: Rõ tên người, chức danh, tổ chức, địa danh, số liệu; thuật ngữ tiếng Anh đọc chuẩn như tiếng Anh."
+      ]
     }
   ]
 }
